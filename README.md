@@ -17,6 +17,12 @@ to 20%. The footline carries New Zealand's one-seat deadlock, the Niger ambush, 
 cyberattack and Argentina's ban on printing money for the government. Every item was reported
 on 27 November 2026.
 
+The design leads with the day's lead story: the hero carries a drawn map of the Gulf with the
+Kuwait, Jazan and Hormuz strike points marked, and a Brent price strip charting the climb to
+$97 with $100 in reach. Each story below is fronted by its key number — 155 drones, €45bn, 10
+killed, ≈1M homes dark, 12,021 cases, 20% tariffs — and the New Zealand footline draws the
+65-of-130 seat count as a bar with the majority line at 66.
+
 ## How it is made
 
 - `entry.png` — the finished image, 1024 × 1024, drawn as a styled newspaper page and rendered
