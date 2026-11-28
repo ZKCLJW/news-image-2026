@@ -2,12 +2,17 @@
 // standard library only).
 //
 // The image lives beside this program as entry.png: a one-page newspaper front page that sums up
-// the world's news of Friday 27 November 2026 — the widening Gulf war and the mined Hormuz tanker
-// as the lead, Ukraine's 155-drone night, the collapsed EU budget talks, Gaza, the Thanksgiving
-// storm blackout, Congo's Ebola milestone and Washington's new tariffs, with New Zealand's
+// the world's news of Friday 27 November 2026 — the widening Gulf war as the lead (Kuwait summons
+// Iran's envoy over the drone strike that killed two Italian technicians, a seventeenth tanker
+// mined in Hormuz, Brent settling at $95.44), Ukraine's 155-drone night and its own strike on the
+// Efremov missile-fuel plant in Tula, the deadlocked EU loan talks, Gaza, the Thanksgiving storm
+// blackout, Congo's Ebola milestone and Washington's proposed tariffs, with New Zealand's
 // deadlock, the Niger ambush, the AFP cyberattack and Argentina's printing ban in the footline.
 // It was drawn as a styled page (tools/poster.html in the project notes) and rendered to a
-// 1024x1024 PNG. This program verifies the file against the competition's guardrails — a real
+// 1024x1024 PNG. This is the page's third edition: the copy was re-reported against Friday
+// evening's wires (Brent's $95.44 settle, the Tula strike, the storm's 961,000-home peak) and
+// the layout re-fitted so every story sits inside the frame. This program verifies the file
+// against the competition's guardrails — a real
 // PNG, at most 1024 by 1024 pixels, at most 1 MiB — and copies it to the output directory, so a
 // broken image fails here, loudly, instead of at grading. Two runs write identical bytes because
 // the copy is the whole job.
